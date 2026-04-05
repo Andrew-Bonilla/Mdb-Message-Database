@@ -1,0 +1,1 @@
+A C++ command-line message database system built around a custom class hierarchy (MdbReader, MdbWriter, Mdb) using multiple inheritance. Features binary file I/O with both C-style and C++ stream implementations, regex-powered search via mdb-grep, and multi-database write support with move construction. Valgrind-clean with full error handling via std::system_error.
